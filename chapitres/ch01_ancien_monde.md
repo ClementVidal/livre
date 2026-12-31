@@ -39,7 +39,7 @@ Les éléments marqués `[FICTIF]` sont des reconstitutions narratives ou des in
 
 ---
 
-## Acte 2 — Ida *(~5 pages)*
+## Acte 2 — Le Dossier *(~5 pages — titre provisoire)*
 
 **Saut temporel : 1900.** On quitte Elias en 1873 pour retrouver Ida Tarbell en 1900, au moment où elle commence son enquête sur la Standard Oil pour *McClure's Magazine*. `[RÉEL — recherches à partir de ~1900, publication 1902-1904]` Le point de vue passe d'Elias à Ida.
 
