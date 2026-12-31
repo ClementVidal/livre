@@ -41,6 +41,12 @@ Les éléments marqués `[FICTIF]` sont des reconstitutions narratives ou des in
 
 ## Acte 2 — Ida *(~5 pages)*
 
+**Saut temporel : 1900.** On quitte Elias en 1873 pour retrouver Ida Tarbell en 1900, au moment où elle commence son enquête sur la Standard Oil pour *McClure's Magazine*. `[RÉEL — recherches à partir de ~1900, publication 1902-1904]` Le point de vue passe d'Elias à Ida.
+
+**Le pont :** entre 1873 et 1900, l'histoire d'Elias s'est répétée des milliers de fois — producteurs et raffineurs phagocytés, jusqu'à la création du Standard Oil Trust (1882). `[RÉEL]`
+
+**Retrouvailles avec Elias :** devenu vieil homme, Elias fait partie des témoins qu'Ida interroge. L'acte 1 est sa blessure, l'acte 2 sa revanche par procuration. `[FICTIF]` Garder l'acte court : idéalement une scène forte (l'entretien Ida / Elias), puis la publication.
+
 **Portrait d'Ida Tarbell.** `[RÉEL — personnage historique]` Elle n'est pas une militante. Elle est méthodique, froide, précise. Quatre ans d'archives, milliers de documents, anciens cadres sous anonymat. `[RÉEL — méthode documentée]` Elle reconstruit la mécanique entière du monopole :
 - Accords secrets avec les compagnies ferroviaires `[RÉEL]`
 - Espions infiltrés chez les concurrents `[RÉEL]`
