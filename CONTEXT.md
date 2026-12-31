@@ -103,8 +103,9 @@ ch08 — L'Organisme du Retour vs Les Drones (guerre physique / armée de drones
 
 - **Ce repo** : source de vérité — structure narrative, bible, personnages
 - **L'auteur** : écrit le texte dans son éditeur personnel
-- **Claude Code** : génère et maintient les fichiers markdown de structure
-- **Claude.ai (projet Écriture)** : réflexion narrative, recherches, décisions d'univers
+- **Claude Code** : génère et maintient les fichiers markdown de structure ; c'est aussi le lieu de la réflexion narrative, des recherches et des décisions d'univers (la discussion Claude.ai « projet Écriture » a été supprimée)
+- **Où vivent les idées** : uniquement dans des fichiers markdown de ce repo. Les décisions verrouillées y sont poussées régulièrement pour ne pas les perdre
+- **Outils abandonnés** : Nébuleuse (Nebuleuse tool) n'est plus utilisé
 
 ---
 
