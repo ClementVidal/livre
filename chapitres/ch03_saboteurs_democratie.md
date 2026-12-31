@@ -1,4 +1,4 @@
-# Chapitre 2 — Les Saboteurs de la Démocratie
+# Chapitre 3 — Les Saboteurs de la Démocratie
 
 > *Partie 1 : L'Asphyxie et l'Éveil — Le Syndicat Global du Bien Commun*
 

@@ -1,10 +1,10 @@
-# Chapitre 0 — L'Ancien Monde avait déjà su
+# Chapitre 1 — L'Ancien Monde avait déjà su
 
-> *Prologue historique — Standard Oil, 1911*
+> *Standard Oil, 1872-1911 — puis retour en 2100*
 
 ---
 
-> **🗂 STATUT : Trame détaillée — À rédiger**
+> **🗂 STATUT : En cours de rédaction — Acte 1 rédigé**
 
 ---
 
@@ -14,9 +14,24 @@ Les éléments marqués `[FICTIF]` sont des reconstitutions narratives ou des in
 
 ---
 
-## Acte 1 — L'Amérique des trusts *(~5 pages)*
+## Acte 1 — Titusville *(~3,5 pages — ✍️ rédigé)*
 
-**Scène d'ouverture :** Titusville, Pennsylvanie, fin XIXe. `[RÉEL — ville pétrolière historique, berceau de l'industrie pétrolière américaine]` Un petit exploitant pétrolier reçoit une lettre de la South Improvement Company — filiale secrète de Standard Oil. `[RÉEL — société réelle, révélée par Tarbell]` Ses tarifs ferroviaires viennent d'être multipliés par trois. Ses concurrents directs bénéficient de remises. Il signe la cession. Il n'a pas le choix. `[RÉEL — mécanisme documenté, vécu par des centaines d'exploitants dont le père d'Ida Tarbell]` Le personnage de l'exploitant lui-même est `[FICTIF — personnage composite représentatif]`
+**Personnage :** Elias Whitcomb, producteur de pétrole à Oil Creek. `[FICTIF — personnage composite représentatif]` Premières perches à ressort installées en 1860 sur un lopin acheté grâce à la vente de la ferme familiale. `[RÉEL — technique de forage de l'époque]` Petite exploitation devenue entreprise florissante. Pas un tendre : il ne se soucie de ses ouvriers que pour ne pas les perdre.
+
+**Hiver 1872.** Une lettre annonce la hausse du fret : doublement vers Buffalo, triplement vers New York — près d'un tiers de son chiffre d'affaires. `[RÉEL — hausse de fin février 1872 ; ordre de grandeur historique : environ un doublement, le triplement est une liberté]`
+
+**La nuit blanche.** Lampe à kérosène, carnets de comptes. Aucune variable d'ajustement : salaires déjà au plus bas, nouveaux forages impossibles. Seule issue envisageable : écouler son stock en espérant une renégociation du fret.
+
+**Le matin à Titusville.** Carrefour principal de Spring Street, un gamin vend le *Morning Herald* `[RÉEL — Titusville Morning Herald, fondé en 1865]`. Elias rêve d'une entente entre producteurs. Il s'installe à l'American House, salle à manger des entrepreneurs du secteur `[À VÉRIFIER — existence de l'hôtel en 1872]`. Mains gelées, neige, vent glacial.
+
+**La révélation dans le journal.** Le transport s'est associé à une liste de raffineurs qui bénéficient d'énormes rabais — ceux-là mêmes qui lui proposent depuis des semaines des prix d'achat dérisoires. `[RÉEL — publication de la liste des membres de la South Improvement Company par la presse régionale]` Elias comprend : transporteurs et raffineurs verrouillent la chaîne de bout en bout. Les raffineurs indépendants vont disparaître, ceux du cartel dicteront le prix du brut.
+
+**Chute de l'acte.** Après des mois d'agonie, une offre de rachat de son exploitation à prix cassé, signée par la Standard Oil. `[FICTIF — liberté chronologique : en 1872-1873 la Standard rachète surtout des raffineurs, souvent via des sociétés écrans]`
+
+**Points historiques ouverts :**
+- [ ] Expéditeur de la lettre : la SIC est le cartel (raffineurs + chemins de fer), pas le transporteur — la hausse est annoncée par les compagnies ferroviaires
+- [ ] « Renégocier auprès de la SIC » → plutôt auprès des chemins de fer
+- [ ] Vérifier l'American House et le prix du journal (4 cents)
 
 **Contexte :** Standard Oil contrôle 90 % du raffinage américain en 1880, entre 60 et 65 % en 1911. `[RÉEL]` Rockefeller présenté non comme un monstre mais comme un homme qui a poussé la logique du marché à son terme naturel : l'élimination de toute concurrence. `[FICTIF — angle narratif, interprétation]`
 

@@ -72,10 +72,10 @@ Filiale agrochimique de la Tétrarchie, nommée en hommage à Fritz Haber. Ses p
 
 | Personnage | Rôle | Notes |
 |------------|------|-------|
-| **Marta** | Protagoniste, 83 ans, Marseille | Génération charnière — a tout vu venir. Point d'entrée du roman (ch01) |
+| **Marta** | Protagoniste, 83 ans, Marseille | Génération charnière — a tout vu venir. Point d'entrée en 2100 (ch02) |
 | **K. Andersen** | Journaliste norvégien, *Nordlys Fritt* | Héritier narratif d'Ida Tarbell. Co-auteur du rapport des 75 % |
 | **E. Moreau** | Jeune économiste français | L'un des premiers membres du Syndicat. Co-auteur du rapport avec Andersen |
-| **Le Professeur** | Père du Mesh | Ancien architecte réseau des corporations. Assassiné au ch06. Son code lui survit |
+| **Le Professeur** | Père du Mesh | Ancien architecte réseau des corporations. Assassiné au ch07. Son code lui survit |
 
 ### Références historiques
 - **Ida Tarbell** : journaliste d'investigation américaine, enquête sur Standard Oil (1902-1904, *McClure's Magazine*). Ancêtre narrative de K. Andersen.
@@ -86,15 +86,15 @@ Filiale agrochimique de la Tétrarchie, nommée en hommage à Fritz Haber. Ses p
 ## Structure du roman
 
 ```
-ch00 — L'Ancien Monde avait déjà su        (prologue — Standard Oil 1911 → retour 2100)
-ch01 — Le Chiffre de la Fin du Monde       (Marta / le rapport Andersen-Moreau)
-ch02 — Les Saboteurs de la Démocratie      (guérilla juridique du Syndicat)
-ch03 — La Naissance du Mesh                (le Professeur / l'Archipel)
-ch04 — Les Nœuds du Risque                 (déploiement du Mesh / les sous-traitants rebelles)
-ch05 — Le Tribunal Décentralisé            (le procès de 2100 sur le Mesh)
-ch06 — Le Sacrifice du Prométhée           (cyberattaque + assassinat du Professeur + verdict)
-ch07 — L'Insurrection Légale               (révélations / Terra Nullius / grève des loyers)
-ch08 — L'Organisme du Retour vs Les Drones (guerre physique / armée de drones)
+ch01 — L'Ancien Monde avait déjà su        (Standard Oil 1872-1911 → retour 2100)
+ch02 — Le Chiffre de la Fin du Monde       (Marta / le rapport Andersen-Moreau)
+ch03 — Les Saboteurs de la Démocratie      (guérilla juridique du Syndicat)
+ch04 — La Naissance du Mesh                (le Professeur / l'Archipel)
+ch05 — Les Nœuds du Risque                 (déploiement du Mesh / les sous-traitants rebelles)
+ch06 — Le Tribunal Décentralisé            (le procès de 2100 sur le Mesh)
+ch07 — Le Sacrifice du Prométhée           (cyberattaque + assassinat du Professeur + verdict)
+ch08 — L'Insurrection Légale               (révélations / Terra Nullius / grève des loyers)
+ch09 — L'Organisme du Retour vs Les Drones (guerre physique / armée de drones)
 ```
 
 ---

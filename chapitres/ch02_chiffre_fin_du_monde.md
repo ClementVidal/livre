@@ -1,4 +1,4 @@
-# Chapitre 1 — Le Chiffre de la Fin du Monde
+# Chapitre 2 — Le Chiffre de la Fin du Monde
 
 > *Partie 1 : L'Asphyxie et l'Éveil — Le Syndicat Global du Bien Commun*
 
